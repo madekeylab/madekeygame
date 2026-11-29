@@ -1,0 +1,19 @@
+[
+  { "id": "cherry-mx-red", "name": "Cherry MX Red", "brand": "Cherry", "type": "linear", "stem_color": "red", "top_housing_color": "black", "bottom_housing_color": "black", "actuation_force_g": 45, "verified": false },
+  { "id": "cherry-mx-black", "name": "Cherry MX Black", "brand": "Cherry", "type": "linear", "stem_color": "black", "top_housing_color": "black", "bottom_housing_color": "black", "actuation_force_g": 60, "verified": false },
+  { "id": "cherry-mx-brown", "name": "Cherry MX Brown", "brand": "Cherry", "type": "tactile", "stem_color": "brown", "top_housing_color": "black", "bottom_housing_color": "black", "actuation_force_g": 45, "verified": false },
+  { "id": "cherry-mx-blue", "name": "Cherry MX Blue", "brand": "Cherry", "type": "clicky", "stem_color": "blue", "top_housing_color": "black", "bottom_housing_color": "black", "actuation_force_g": 50, "verified": false },
+  { "id": "cherry-mx-clear", "name": "Cherry MX Clear", "brand": "Cherry", "type": "tactile", "stem_color": "clear", "top_housing_color": "black", "bottom_housing_color": "black", "actuation_force_g": 65, "verified": false },
+  { "id": "cherry-mx-speed-silver", "name": "Cherry MX Speed Silver", "brand": "Cherry", "type": "linear", "stem_color": "silver", "top_housing_color": "black", "bottom_housing_color": "black", "actuation_force_g": 45, "verified": false },
+  { "id": "cherry-mx-red-rgb", "name": "Cherry MX Red RGB", "brand": "Cherry", "type": "linear", "stem_color": "red", "top_housing_color": "clear", "bottom_housing_color": "clear", "actuation_force_g": 45, "verified": false },
+  { "id": "cherry-mx-brown-rgb", "name": "Cherry MX Brown RGB", "brand": "Cherry", "type": "tactile", "stem_color": "brown", "top_housing_color": "clear", "bottom_housing_color": "clear", "actuation_force_g": 45, "verified": false },
+  { "id": "cherry-mx-blue-rgb", "name": "Cherry MX Blue RGB", "brand": "Cherry", "type": "clicky", "stem_color": "blue", "top_housing_color": "clear", "bottom_housing_color": "clear", "actuation_force_g": 50, "verified": false },
+  { "id": "gateron-red", "name": "Gateron Red", "brand": "Gateron", "type": "linear", "stem_color": "red", "top_housing_color": "clear", "bottom_housing_color": "black", "actuation_force_g": 45, "verified": false },
+  { "id": "gateron-yellow", "name": "Gateron Yellow", "brand": "Gateron", "type": "linear", "stem_color": "yellow", "top_housing_color": "clear", "bottom_housing_color": "black", "actuation_force_g": 50, "verified": false },
+  { "id": "gateron-brown", "name": "Gateron Brown", "brand": "Gateron", "type": "tactile", "stem_color": "brown", "top_housing_color": "clear", "bottom_housing_color": "black", "actuation_force_g": 45, "verified": false },
+  { "id": "gateron-blue", "name": "Gateron Blue", "brand": "Gateron", "type": "clicky", "stem_color": "blue", "top_housing_color": "clear", "bottom_housing_color": "black", "actuation_force_g": 55, "verified": false },
+  { "id": "gateron-black", "name": "Gateron Black", "brand": "Gateron", "type": "linear", "stem_color": "black", "top_housing_color": "clear", "bottom_housing_color": "black", "actuation_force_g": 50, "verified": false },
+  { "id": "gateron-milky-yellow", "name": "Gateron Milky Yellow", "brand": "Gateron", "type": "linear", "stem_color": "yellow", "top_housing_color": "milky", "bottom_housing_color": "milky", "actuation_force_g": 50, "verified": false },
+  { "id": "gateron-ink-black-v2", "name": "Gateron Ink Black V2", "brand": "Gateron", "type": "linear", "stem_color": "black", "top_housing_color": "smoky", "bottom_housing_color": "smoky", "actuation_force_g": 60, "verified": false },
+  { "id": "novelkeys-cream", "name": "NovelKeys Cream", "brand": "NovelKeys", "type": "linear", "stem_color": "cream", "top_housing_color": "cream", "bottom_housing_color": "cream", "actuation_force_g": 55, "verified": false }
+]

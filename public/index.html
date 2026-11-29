@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스위치 찾기</title>
+<style>
+  :root {
+    --bg: #f6f6f4; --card: #fff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e3de;
+    --accent: #2f6fdf; --ok: #1f8a4c; --warn: #b7791f; --bad: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141413; --card: #1e1e1c; --text: #ececea; --muted: #9a9a94; --line: #33332f;
+      --accent: #6c9cff; --ok: #4cc27f; --warn: #e0a84a; --bad: #f08078; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: .95rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+  .pick { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn { font: inherit; border: 0; border-radius: 8px; padding: 10px 16px; cursor: pointer;
+    background: var(--accent); color: #fff; }
+  .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  input[type=file] { display: none; }
+  #preview { display: none; width: 100%; max-height: 320px; object-fit: contain; border-radius: 8px; margin-top: 12px; background: var(--bg); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  label { display: block; font-size: .85rem; color: var(--muted); }
+  select, input[type=text] { width: 100%; font: inherit; padding: 8px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); margin-top: 4px; }
+  .notes { color: var(--muted); font-size: .9rem; margin: 12px 0 0; }
+  .status { margin: 8px 0 0; font-size: .95rem; }
+  .status.error { color: var(--bad); }
+  ol { list-style: none; padding: 0; margin: 0; }
+  li.result { border-top: 1px solid var(--line); padding: 12px 0; }
+  li.result:first-child { border-top: 0; }
+  .row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .name { font-weight: 600; }
+  .score { font-variant-numeric: tabular-nums; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; font-size: .8rem; }
+  .tag { border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; }
+  .tag.exact { border-color: var(--ok); color: var(--ok); }
+  .tag.similar { border-color: var(--warn); color: var(--warn); }
+  .tag.none { color: var(--muted); text-decoration: line-through; }
+  .unverified { font-size: .75rem; color: var(--warn); }
+  @media (max-width: 420px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>스위치 찾기</h1>
+  <p class="sub">키캡을 뺀 스위치를 위쪽 비스듬히에서 찍으면 스템·상부·하부 하우징과 로고가 잘 보입니다.</p>
+
+  <section class="card">
+    <div class="pick">
+      <label class="btn" for="camera">사진 찍기</label>
+      <label class="btn secondary" for="gallery">앨범에서 선택</label>
+      <input id="camera" type="file" accept="image/*" capture="environment">
+      <input id="gallery" type="file" accept="image/*">
+    </div>
+    <img id="preview" alt="선택한 스위치 사진">
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <section class="card">
+    <h2 style="font-size:1.1rem;margin:0 0 12px">인식 결과 <span style="font-weight:400;color:var(--muted);font-size:.85rem">(틀렸다면 고쳐서 다시 검색)</span></h2>
+    <div class="grid">
+      <div><label for="brand">브랜드</label><input id="brand" type="text" list="brand-list" placeholder="모름"></div>
+      <div><label for="stem_color">스템 색상</label><select id="stem_color"></select></div>
+      <div><label for="top_housing_color">상부 하우징</label><select id="top_housing_color"></select></div>
+      <div><label for="bottom_housing_color">하부 하우징</label><select id="bottom_housing_color"></select></div>
+    </div>
+    <datalist id="brand-list"></datalist>
+    <p id="notes" class="notes"></p>
+    <button id="research" style="margin-top:12px">이 조건으로 검색</button>
+  </section>
+
+  <section class="card">
+    <h2 style="font-size:1.1rem;margin:0 0 8px">후보 스위치</h2>
+    <ol id="results"><li class="notes">사진을 올리거나 조건을 골라 검색하세요.</li></ol>
+  </section>
+</main>
+
+<script>
+const FIELDS = ["stem_color", "top_housing_color", "bottom_housing_color"];
+const LABELS = { brand: "브랜드", stem_color: "스템", top_housing_color: "상부", bottom_housing_color: "하부" };
+let COLORS = {};
+const $ = (id) => document.getElementById(id);
+
+function setStatus(msg, isError = false) {
+  $("status").textContent = msg;
+  $("status").className = "status" + (isError ? " error" : "");
+}
+
+async function init() {
+  const meta = await (await fetch("/api/meta")).json();
+  COLORS = meta.colors;
+  for (const f of FIELDS) {
+    const sel = $(f);
+    sel.add(new Option("모름", ""));
+    for (const [k, v] of Object.entries(COLORS)) sel.add(new Option(v, k));
+  }
+  for (const b of meta.brands) $("brand-list").append(new Option(b));
+}
+
+// 큰 사진(HEIC 포함)을 브라우저에서 JPEG로 줄여 보낸다.
+function resizeToJpeg(file, maxSide = 1568) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const scale = Math.min(1, maxSide / Math.max(img.width, img.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(img.width * scale);
+      c.height = Math.round(img.height * scale);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(img.src);
+      resolve(c.toDataURL("image/jpeg", 0.9));
+    };
+    img.onerror = () => reject(new Error("이미지를 읽을 수 없습니다."));
+    img.src = URL.createObjectURL(file);
+  });
+}
+
+async function onFile(e) {
+  const file = e.target.files[0];
+  e.target.value = "";
+  if (!file) return;
+  try {
+    const dataUrl = await resizeToJpeg(file);
+    $("preview").src = dataUrl;
+    $("preview").style.display = "block";
+    setStatus("분석 중… (10~30초 걸릴 수 있어요)");
+    const res = await fetch("/api/identify", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ image: dataUrl }),
+    });
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || "분석 실패");
+    const a = body.analysis;
+    $("brand").value = a.brand ?? "";
+    for (const f of FIELDS) $(f).value = a[f] ?? "";
+    $("notes").textContent = [a.notes, a.brand_evidence && `로고: ${a.brand_evidence}`].filter(Boolean).join(" · ");
+    if (!a.is_switch) {
+      setStatus("스위치가 보이지 않습니다. 다시 찍어 주세요.", true);
+      renderResults([]);
+      return;
+    }
+    setStatus(`분석 완료 (신뢰도: ${{ high: "높음", medium: "보통", low: "낮음" }[a.confidence]})`);
+    renderResults(body.results);
+  } catch (err) {
+    setStatus(err.message, true);
+  }
+}
+
+async function research() {
+  const params = new URLSearchParams();
+  if ($("brand").value.trim()) params.set("brand", $("brand").value.trim());
+  for (const f of FIELDS) if ($(f).value) params.set(f, $(f).value);
+  if ([...params].length === 0) return setStatus("조건을 하나 이상 골라 주세요.", true);
+  const body = await (await fetch("/api/search?" + params)).json();
+  renderResults(body.results);
+}
+
+function renderResults(results) {
+  const ol = $("results");
+  ol.replaceChildren();
+  if (!results.length) {
+    ol.innerHTML = '<li class="notes">일치하는 스위치가 없습니다. 조건을 바꾸거나 DB에 추가해 주세요.</li>';
+    return;
+  }
+  for (const r of results) {
+    const s = r.switch;
+    const li = document.createElement("li");
+    li.className = "result";
+    const row = document.createElement("div");
+    row.className = "row";
+    const name = document.createElement("span");
+    name.className = "name";
+    name.textContent = s.name;
+    const score = document.createElement("span");
+    score.className = "score";
+    score.textContent = Math.round(r.score * 100) + "%";
+    row.append(name, score);
+    const tags = document.createElement("div");
+    tags.className = "tags";
+    const desc = { brand: s.brand, stem_color: COLORS[s.stem_color], top_housing_color: COLORS[s.top_housing_color], bottom_housing_color: COLORS[s.bottom_housing_color] };
+    for (const k of ["brand", ...FIELDS]) {
+      const t = document.createElement("span");
+      t.className = "tag " + (r.matched[k] ?? "");
+      t.textContent = `${LABELS[k]} ${desc[k]}`;
+      tags.append(t);
+    }
+    li.append(row, tags);
+    if (!s.verified) {
+      const u = document.createElement("div");
+      u.className = "unverified";
+      u.textContent = "미검증 데이터";
+      li.append(u);
+    }
+    ol.append(li);
+  }
+}
+
+$("camera").addEventListener("change", onFile);
+$("gallery").addEventListener("change", onFile);
+$("research").addEventListener("click", research);
+init().catch(() => setStatus("서버에 연결할 수 없습니다.", true));
+</script>
+</body>
+</html>
