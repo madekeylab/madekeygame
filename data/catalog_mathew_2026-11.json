@@ -16,7 +16,9 @@
   "spring_mm": "18",
   "pins": "2",
   "tactile_force": "",
-  "note": "브랜드 미표기"
+  "note": "브랜드 미표기",
+  "id": "silent-magnetic-switch",
+  "image": "data/images/switches/silent-magnetic-switch.jpg"
  },
  {
   "page": 1,
@@ -35,7 +37,9 @@
   "spring_mm": "18",
   "pins": "2",
   "tactile_force": "",
-  "note": "브랜드는 상세 링크(Haimu) 기준"
+  "note": "브랜드는 상세 링크(Haimu) 기준",
+  "id": "haimu-ice-jade-magnetic-switch",
+  "image": "data/images/switches/haimu-ice-jade-magnetic-switch.jpg"
  },
  {
   "page": 1,
@@ -54,7 +58,9 @@
   "spring_mm": "18",
   "pins": "2",
   "tactile_force": "",
-  "note": "브랜드는 상세 링크(Haimu) 기준, 스냅 고정 2핀"
+  "note": "브랜드는 상세 링크(Haimu) 기준, 스냅 고정 2핀",
+  "id": "haimu-ice-jade-pro-magnetic-switch",
+  "image": "data/images/switches/haimu-ice-jade-pro-magnetic-switch.jpg"
  },
  {
   "page": 1,
@@ -73,7 +79,9 @@
   "spring_mm": "22",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-jade",
+  "image": "data/images/switches/haimu-jade.jpg"
  },
  {
   "page": 1,
@@ -92,7 +100,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-wing-chun-magnetic-switch",
+  "image": "data/images/switches/leobog-wing-chun-magnetic-switch.jpg"
  },
  {
   "page": 1,
@@ -111,7 +121,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-black-emperor-magnetic-switch",
+  "image": "data/images/switches/leobog-black-emperor-magnetic-switch.jpg"
  },
  {
   "page": 1,
@@ -130,7 +142,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-sea-emperor-magnetic-switch",
+  "image": "data/images/switches/leobog-sea-emperor-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -149,7 +163,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-jade-emperor-magnetic-switch",
+  "image": "data/images/switches/leobog-jade-emperor-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -168,7 +184,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-pink-emperor-magnetic-switch",
+  "image": "data/images/switches/leobog-pink-emperor-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -187,7 +205,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-silver-magnetic-switch",
+  "image": "data/images/switches/leobog-silver-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -206,7 +226,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-gold-magnetic-switch",
+  "image": "data/images/switches/leobog-gold-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -225,7 +247,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-yudi-magnetic-switch",
+  "image": "data/images/switches/leobog-yudi-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -244,7 +268,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-honey-snow-magnetic-switch",
+  "image": "data/images/switches/leobog-honey-snow-magnetic-switch.jpg"
  },
  {
   "page": 2,
@@ -263,7 +289,9 @@
   "spring_mm": "21",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-magneto-switch",
+  "image": "data/images/switches/ttc-magneto-switch.jpg"
  },
  {
   "page": 2,
@@ -282,7 +310,9 @@
   "spring_mm": "21",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-magneto-switch-rgb",
+  "image": "data/images/switches/ttc-magneto-switch-rgb.jpg"
  },
  {
   "page": 2,
@@ -301,7 +331,9 @@
   "spring_mm": "20",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-magnetic-jade-pro-switch",
+  "image": "data/images/switches/gateron-magnetic-jade-pro-switch.jpg"
  },
  {
   "page": 3,
@@ -320,7 +352,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-white-jade-magnetic-switch",
+  "image": "data/images/switches/jerrzi-white-jade-magnetic-switch.jpg"
  },
  {
   "page": 3,
@@ -339,7 +373,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-harness-wind-magnetic-switch",
+  "image": "data/images/switches/jerrzi-harness-wind-magnetic-switch.jpg"
  },
  {
   "page": 3,
@@ -358,7 +394,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-blue-jade-magnetic-switch",
+  "image": "data/images/switches/jerrzi-blue-jade-magnetic-switch.jpg"
  },
  {
   "page": 3,
@@ -377,7 +415,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-ruyi-magnetic-switch",
+  "image": "data/images/switches/jerrzi-ruyi-magnetic-switch.jpg"
  },
  {
   "page": 3,
@@ -396,7 +436,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "huano-gesha-latte-switch",
+  "image": "data/images/switches/huano-gesha-latte-switch.jpg"
  },
  {
   "page": 3,
@@ -415,7 +457,9 @@
   "spring_mm": "22",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-gourd-switch",
+  "image": "data/images/switches/haimu-gourd-switch.jpg"
  },
  {
   "page": 3,
@@ -434,7 +478,9 @@
   "spring_mm": "22",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-sea-salt-linear-switch",
+  "image": "data/images/switches/haimu-sea-salt-linear-switch.jpg"
  },
  {
   "page": 3,
@@ -453,7 +499,9 @@
   "spring_mm": "15",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-sea-salt-silent-linear-switch",
+  "image": "data/images/switches/haimu-sea-salt-silent-linear-switch.jpg"
  },
  {
   "page": 4,
@@ -472,7 +520,9 @@
   "spring_mm": "22",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-sea-salt-tactile-switch",
+  "image": "data/images/switches/haimu-sea-salt-tactile-switch.jpg"
  },
  {
   "page": 4,
@@ -491,7 +541,9 @@
   "spring_mm": "15",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-heartbeat-switch",
+  "image": "data/images/switches/haimu-heartbeat-switch.jpg"
  },
  {
   "page": 4,
@@ -510,7 +562,9 @@
   "spring_mm": "22",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-milk-ice-switch",
+  "image": "data/images/switches/haimu-milk-ice-switch.jpg"
  },
  {
   "page": 4,
@@ -529,7 +583,9 @@
   "spring_mm": "18",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-bean-powder-switch",
+  "image": "data/images/switches/haimu-bean-powder-switch.jpg"
  },
  {
   "page": 4,
@@ -548,7 +604,9 @@
   "spring_mm": "22",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-voice-actor-switch",
+  "image": "data/images/switches/haimu-voice-actor-switch.jpg"
  },
  {
   "page": 4,
@@ -567,7 +625,9 @@
   "spring_mm": "18",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-lotus-switch",
+  "image": "data/images/switches/haimu-lotus-switch.jpg"
  },
  {
   "page": 4,
@@ -586,7 +646,9 @@
   "spring_mm": "18",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-midnight-blue",
+  "image": "data/images/switches/haimu-midnight-blue.jpg"
  },
  {
   "page": 4,
@@ -605,7 +667,9 @@
   "spring_mm": "18",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "haimu-diamond-switch",
+  "image": "data/images/switches/haimu-diamond-switch.jpg"
  },
  {
   "page": 4,
@@ -624,7 +688,9 @@
   "spring_mm": "21",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-peach-v2",
+  "image": "data/images/switches/outemu-silent-peach-v2.jpg"
  },
  {
   "page": 5,
@@ -643,7 +709,9 @@
   "spring_mm": "21",
   "pins": "5",
   "tactile_force": "50",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-lemon-v2",
+  "image": "data/images/switches/outemu-silent-lemon-v2.jpg"
  },
  {
   "page": 5,
@@ -662,7 +730,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-peach-v3",
+  "image": "data/images/switches/outemu-silent-peach-v3.jpg"
  },
  {
   "page": 5,
@@ -681,7 +751,9 @@
   "spring_mm": "21",
   "pins": "5",
   "tactile_force": "50",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-lemon-v3",
+  "image": "data/images/switches/outemu-silent-lemon-v3.jpg"
  },
  {
   "page": 5,
@@ -700,7 +772,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-gray",
+  "image": "data/images/switches/outemu-silent-gray.jpg"
  },
  {
   "page": 5,
@@ -719,7 +793,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-white",
+  "image": "data/images/switches/outemu-silent-white.jpg"
  },
  {
   "page": 5,
@@ -738,7 +814,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-yellow",
+  "image": "data/images/switches/outemu-silent-yellow.jpg"
  },
  {
   "page": 5,
@@ -757,7 +835,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "45",
-  "note": ""
+  "note": "",
+  "id": "outemu-cream-pink-pro",
+  "image": "data/images/switches/outemu-cream-pink-pro.jpg"
  },
  {
   "page": 5,
@@ -776,7 +856,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "45",
-  "note": ""
+  "note": "",
+  "id": "outemu-cream-yellow-pro",
+  "image": "data/images/switches/outemu-cream-yellow-pro.jpg"
  },
  {
   "page": 5,
@@ -795,7 +877,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "60",
-  "note": ""
+  "note": "",
+  "id": "outemu-cream-blue-pro",
+  "image": "data/images/switches/outemu-cream-blue-pro.jpg"
  },
  {
   "page": 6,
@@ -814,7 +898,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "70±10",
-  "note": ""
+  "note": "",
+  "id": "outemu-clicky-ocean",
+  "image": "data/images/switches/outemu-clicky-ocean.jpg"
  },
  {
   "page": 6,
@@ -833,7 +919,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-silent-ocean",
+  "image": "data/images/switches/outemu-silent-ocean.jpg"
  },
  {
   "page": 6,
@@ -852,7 +940,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-milk-tea",
+  "image": "data/images/switches/outemu-milk-tea.jpg"
  },
  {
   "page": 6,
@@ -871,7 +961,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-milk-green",
+  "image": "data/images/switches/outemu-milk-green.jpg"
  },
  {
   "page": 6,
@@ -890,7 +982,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-milk-peach",
+  "image": "data/images/switches/outemu-milk-peach.jpg"
  },
  {
   "page": 6,
@@ -909,7 +1003,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-bailan",
+  "image": "data/images/switches/outemu-bailan.jpg"
  },
  {
   "page": 6,
@@ -928,7 +1024,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-emerald",
+  "image": "data/images/switches/outemu-emerald.jpg"
  },
  {
   "page": 6,
@@ -947,7 +1045,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-crystal",
+  "image": "data/images/switches/outemu-crystal.jpg"
  },
  {
   "page": 6,
@@ -966,7 +1066,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "65",
-  "note": ""
+  "note": "",
+  "id": "outemu-panda",
+  "image": "data/images/switches/outemu-panda.jpg"
  },
  {
   "page": 7,
@@ -985,7 +1087,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-samuume",
+  "image": "data/images/switches/outemu-samuume.jpg"
  },
  {
   "page": 7,
@@ -1004,7 +1108,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-lotus",
+  "image": "data/images/switches/outemu-lotus.jpg"
  },
  {
   "page": 7,
@@ -1023,7 +1129,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-dust-proof-green",
+  "image": "data/images/switches/outemu-dust-proof-green.jpg"
  },
  {
   "page": 7,
@@ -1042,7 +1150,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-dust-proof-black",
+  "image": "data/images/switches/outemu-dust-proof-black.jpg"
  },
  {
   "page": 7,
@@ -1061,7 +1171,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-dust-proof-red",
+  "image": "data/images/switches/outemu-dust-proof-red.jpg"
  },
  {
   "page": 7,
@@ -1080,7 +1192,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-dust-proof-brown",
+  "image": "data/images/switches/outemu-dust-proof-brown.jpg"
  },
  {
   "page": 7,
@@ -1099,7 +1213,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-dust-proof-purple",
+  "image": "data/images/switches/outemu-dust-proof-purple.jpg"
  },
  {
   "page": 7,
@@ -1118,7 +1234,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-dust-proof-blue",
+  "image": "data/images/switches/outemu-dust-proof-blue.jpg"
  },
  {
   "page": 7,
@@ -1137,7 +1255,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-green-banana-switch",
+  "image": "data/images/switches/outemu-green-banana-switch.jpg"
  },
  {
   "page": 8,
@@ -1156,7 +1276,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "outemu-pitaya-switch-v3",
+  "image": "data/images/switches/outemu-pitaya-switch-v3.jpg"
  },
  {
   "page": 8,
@@ -1175,7 +1297,9 @@
   "spring_mm": "22",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-baby-kangaroo-2-0",
+  "image": "data/images/switches/gateron-baby-kangaroo-2-0.jpg"
  },
  {
   "page": 8,
@@ -1194,7 +1318,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-milky-yellow",
+  "image": "data/images/switches/gateron-milky-yellow.jpg"
  },
  {
   "page": 8,
@@ -1213,7 +1339,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-g-yellow-3-0",
+  "image": "data/images/switches/gateron-g-yellow-3-0.jpg"
  },
  {
   "page": 8,
@@ -1232,7 +1360,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-g-silver3-0",
+  "image": "data/images/switches/gateron-g-silver3-0.jpg"
  },
  {
   "page": 8,
@@ -1251,7 +1381,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-g-white3-0",
+  "image": "data/images/switches/gateron-g-white3-0.jpg"
  },
  {
   "page": 8,
@@ -1270,7 +1402,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "gateron-milk-shake",
+  "image": "data/images/switches/gateron-milk-shake.jpg"
  },
  {
   "page": 8,
@@ -1289,7 +1423,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ktt-blue-tears",
+  "image": "data/images/switches/ktt-blue-tears.jpg"
  },
  {
   "page": 8,
@@ -1308,7 +1444,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ktt-hyacinth",
+  "image": "data/images/switches/ktt-hyacinth.jpg"
  },
  {
   "page": 9,
@@ -1327,7 +1465,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "50",
-  "note": ""
+  "note": "",
+  "id": "ktt-kang-white-v3",
+  "image": "data/images/switches/ktt-kang-white-v3.jpg"
  },
  {
   "page": 9,
@@ -1346,7 +1486,9 @@
   "spring_mm": "22",
   "pins": "",
   "tactile_force": "",
-  "note": "두 가지 압력 버전"
+  "note": "두 가지 압력 버전",
+  "id": "ktt-wine-red-pro",
+  "image": "data/images/switches/ktt-wine-red-pro.jpg"
  },
  {
   "page": 9,
@@ -1365,7 +1507,9 @@
   "spring_mm": "18",
   "pins": "",
   "tactile_force": "",
-  "note": "카탈로그에 'Trigger Force: 1.9mm'로 오기 → 작동거리로 해석"
+  "note": "카탈로그에 'Trigger Force: 1.9mm'로 오기 → 작동거리로 해석",
+  "id": "ktt-red-wine-v2",
+  "image": "data/images/switches/ktt-red-wine-v2.jpg"
  },
  {
   "page": 9,
@@ -1384,7 +1528,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ktt-flowing-cloud",
+  "image": "data/images/switches/ktt-flowing-cloud.jpg"
  },
  {
   "page": 9,
@@ -1403,7 +1549,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ktt-coconut-latte",
+  "image": "data/images/switches/ktt-coconut-latte.jpg"
  },
  {
   "page": 9,
@@ -1422,7 +1570,9 @@
   "spring_mm": "20",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ktt-evening-blossoms-switch",
+  "image": "data/images/switches/ktt-evening-blossoms-switch.jpg"
  },
  {
   "page": 9,
@@ -1441,7 +1591,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-arctic-fox",
+  "image": "data/images/switches/kailh-box-arctic-fox.jpg"
  },
  {
   "page": 9,
@@ -1460,7 +1612,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "95",
-  "note": ""
+  "note": "",
+  "id": "kailh-navy",
+  "image": "data/images/switches/kailh-navy.jpg"
  },
  {
   "page": 9,
@@ -1479,7 +1633,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "75",
-  "note": ""
+  "note": "",
+  "id": "kailh-jade",
+  "image": "data/images/switches/kailh-jade.jpg"
  },
  {
   "page": 10,
@@ -1498,7 +1654,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "55",
-  "note": ""
+  "note": "",
+  "id": "kailh-summer",
+  "image": "data/images/switches/kailh-summer.jpg"
  },
  {
   "page": 10,
@@ -1517,7 +1675,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "55±10",
-  "note": ""
+  "note": "",
+  "id": "kailh-autumn",
+  "image": "data/images/switches/kailh-autumn.jpg"
  },
  {
   "page": 10,
@@ -1536,7 +1696,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "52",
-  "note": ""
+  "note": "",
+  "id": "kailh-winter",
+  "image": "data/images/switches/kailh-winter.jpg"
  },
  {
   "page": 10,
@@ -1555,7 +1717,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "55",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-white-v2",
+  "image": "data/images/switches/kailh-box-white-v2.jpg"
  },
  {
   "page": 10,
@@ -1574,7 +1738,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "75",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-brown-v2",
+  "image": "data/images/switches/kailh-box-brown-v2.jpg"
  },
  {
   "page": 10,
@@ -1593,7 +1759,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-red-v2",
+  "image": "data/images/switches/kailh-box-red-v2.jpg"
  },
  {
   "page": 10,
@@ -1612,7 +1780,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-ice-cream-pro",
+  "image": "data/images/switches/kailh-box-ice-cream-pro.jpg"
  },
  {
   "page": 10,
@@ -1631,7 +1801,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-blueberry-ice-cream-pro",
+  "image": "data/images/switches/kailh-box-blueberry-ice-cream-pro.jpg"
  },
  {
   "page": 10,
@@ -1650,7 +1822,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-box-cloud-leopard",
+  "image": "data/images/switches/kailh-box-cloud-leopard.jpg"
  },
  {
   "page": 11,
@@ -1669,7 +1843,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-islet",
+  "image": "data/images/switches/kailh-islet.jpg"
  },
  {
   "page": 11,
@@ -1688,7 +1864,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "kailh-whale",
+  "image": "data/images/switches/kailh-whale.jpg"
  },
  {
   "page": 11,
@@ -1707,7 +1885,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-speed-silver",
+  "image": "data/images/switches/ttc-speed-silver.jpg"
  },
  {
   "page": 11,
@@ -1726,7 +1906,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-neptune",
+  "image": "data/images/switches/ttc-neptune.jpg"
  },
  {
   "page": 11,
@@ -1745,7 +1927,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-venus",
+  "image": "data/images/switches/ttc-venus.jpg"
  },
  {
   "page": 11,
@@ -1764,7 +1948,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-frozen-v2",
+  "image": "data/images/switches/ttc-frozen-v2.jpg"
  },
  {
   "page": 11,
@@ -1783,7 +1969,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-iron-superman",
+  "image": "data/images/switches/ttc-iron-superman.jpg"
  },
  {
   "page": 11,
@@ -1802,7 +1990,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-flame-red-v2",
+  "image": "data/images/switches/ttc-flame-red-v2.jpg"
  },
  {
   "page": 11,
@@ -1821,7 +2011,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-flame-snow-v2",
+  "image": "data/images/switches/ttc-flame-snow-v2.jpg"
  },
  {
   "page": 12,
@@ -1840,7 +2032,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-flame-purple-v2",
+  "image": "data/images/switches/ttc-flame-purple-v2.jpg"
  },
  {
   "page": 12,
@@ -1859,7 +2053,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-twilight-purple",
+  "image": "data/images/switches/ttc-twilight-purple.jpg"
  },
  {
   "page": 12,
@@ -1878,7 +2074,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "ttc-silent-bluish-white",
+  "image": "data/images/switches/ttc-silent-bluish-white.jpg"
  },
  {
   "page": 12,
@@ -1897,7 +2095,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-honey-sugar",
+  "image": "data/images/switches/mmd-honey-sugar.jpg"
  },
  {
   "page": 12,
@@ -1916,7 +2116,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-blue-evening-silent-switch",
+  "image": "data/images/switches/mmd-blue-evening-silent-switch.jpg"
  },
  {
   "page": 12,
@@ -1935,7 +2137,9 @@
   "spring_mm": "20",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-aqua-king-silent",
+  "image": "data/images/switches/mmd-aqua-king-silent.jpg"
  },
  {
   "page": 12,
@@ -1954,7 +2158,9 @@
   "spring_mm": "20",
   "pins": "",
   "tactile_force": "",
-  "note": "압력별 3가지 버전"
+  "note": "압력별 3가지 버전",
+  "id": "mmd-water-king",
+  "image": "data/images/switches/mmd-water-king.jpg"
  },
  {
   "page": 12,
@@ -1973,7 +2179,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "두 가지 압력 버전"
+  "note": "두 가지 압력 버전",
+  "id": "mmd-holy-panda-v2",
+  "image": "data/images/switches/mmd-holy-panda-v2.jpg"
  },
  {
   "page": 12,
@@ -1992,7 +2200,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-matcha-ice-cream-v3",
+  "image": "data/images/switches/mmd-matcha-ice-cream-v3.jpg"
  },
  {
   "page": 13,
@@ -2011,7 +2221,9 @@
   "spring_mm": "21",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-princess-silent",
+  "image": "data/images/switches/mmd-princess-silent.jpg"
  },
  {
   "page": 13,
@@ -2030,7 +2242,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "리니어/택타일, 압력별 버전"
+  "note": "리니어/택타일, 압력별 버전",
+  "id": "mmd-princess-v3",
+  "image": "data/images/switches/mmd-princess-v3.jpg"
  },
  {
   "page": 13,
@@ -2049,7 +2263,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-original-ice-cream-v4",
+  "image": "data/images/switches/mmd-original-ice-cream-v4.jpg"
  },
  {
   "page": 13,
@@ -2068,7 +2284,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "55",
-  "note": ""
+  "note": "",
+  "id": "mmd-lavender-purple-pro",
+  "image": "data/images/switches/mmd-lavender-purple-pro.jpg"
  },
  {
   "page": 13,
@@ -2087,7 +2305,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-np-switch",
+  "image": "data/images/switches/mmd-np-switch.jpg"
  },
  {
   "page": 13,
@@ -2106,7 +2326,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-ink-orange",
+  "image": "data/images/switches/mmd-ink-orange.jpg"
  },
  {
   "page": 13,
@@ -2125,7 +2347,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-ink-purple",
+  "image": "data/images/switches/mmd-ink-purple.jpg"
  },
  {
   "page": 13,
@@ -2144,7 +2368,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-ink-green",
+  "image": "data/images/switches/mmd-ink-green.jpg"
  },
  {
   "page": 13,
@@ -2163,7 +2389,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-ink-yellow",
+  "image": "data/images/switches/mmd-ink-yellow.jpg"
  },
  {
   "page": 14,
@@ -2182,7 +2410,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "mmd-ink-white",
+  "image": "data/images/switches/mmd-ink-white.jpg"
  },
  {
   "page": 14,
@@ -2201,7 +2431,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": "압력별 4가지 버전"
+  "note": "압력별 4가지 버전",
+  "id": "mmd-vivian",
+  "image": "data/images/switches/mmd-vivian.jpg"
  },
  {
   "page": 14,
@@ -2220,7 +2452,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-nimbus-v3",
+  "image": "data/images/switches/leobog-nimbus-v3.jpg"
  },
  {
   "page": 14,
@@ -2239,7 +2473,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-ice-vein",
+  "image": "data/images/switches/leobog-ice-vein.jpg"
  },
  {
   "page": 14,
@@ -2258,7 +2494,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-reaper",
+  "image": "data/images/switches/leobog-reaper.jpg"
  },
  {
   "page": 14,
@@ -2277,7 +2515,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-seiya",
+  "image": "data/images/switches/leobog-seiya.jpg"
  },
  {
   "page": 14,
@@ -2296,7 +2536,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-space-golden",
+  "image": "data/images/switches/leobog-space-golden.jpg"
  },
  {
   "page": 14,
@@ -2315,7 +2557,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-jasper",
+  "image": "data/images/switches/leobog-jasper.jpg"
  },
  {
   "page": 14,
@@ -2334,7 +2578,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-light-feather",
+  "image": "data/images/switches/leobog-light-feather.jpg"
  },
  {
   "page": 15,
@@ -2353,7 +2599,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-rambo",
+  "image": "data/images/switches/leobog-rambo.jpg"
  },
  {
   "page": 15,
@@ -2372,7 +2620,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-flower-field",
+  "image": "data/images/switches/leobog-flower-field.jpg"
  },
  {
   "page": 15,
@@ -2391,7 +2641,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "카탈로그 표기상 초기압(62gf)이 작동압보다 큼"
+  "note": "카탈로그 표기상 초기압(62gf)이 작동압보다 큼",
+  "id": "leobog-ink-crystal-v3",
+  "image": "data/images/switches/leobog-ink-crystal-v3.jpg"
  },
  {
   "page": 15,
@@ -2410,7 +2662,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-ice-blue",
+  "image": "data/images/switches/leobog-ice-blue.jpg"
  },
  {
   "page": 15,
@@ -2429,7 +2683,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-block-v3",
+  "image": "data/images/switches/leobog-block-v3.jpg"
  },
  {
   "page": 15,
@@ -2448,7 +2704,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-chive-v2",
+  "image": "data/images/switches/leobog-chive-v2.jpg"
  },
  {
   "page": 15,
@@ -2467,7 +2725,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-barbie",
+  "image": "data/images/switches/leobog-barbie.jpg"
  },
  {
   "page": 15,
@@ -2486,7 +2746,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-smoky-purple",
+  "image": "data/images/switches/leobog-smoky-purple.jpg"
  },
  {
   "page": 15,
@@ -2505,7 +2767,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-graywood-v3",
+  "image": "data/images/switches/leobog-graywood-v3.jpg"
  },
  {
   "page": 16,
@@ -2524,7 +2788,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-graywood-switch-v4",
+  "image": "data/images/switches/leobog-graywood-switch-v4.jpg"
  },
  {
   "page": 16,
@@ -2543,7 +2809,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-ice-crystal",
+  "image": "data/images/switches/leobog-ice-crystal.jpg"
  },
  {
   "page": 16,
@@ -2562,7 +2830,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "leobog-ice-soul",
+  "image": "data/images/switches/leobog-ice-soul.jpg"
  },
  {
   "page": 16,
@@ -2581,7 +2851,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "hmx-freya",
+  "image": "data/images/switches/hmx-freya.jpg"
  },
  {
   "page": 16,
@@ -2600,7 +2872,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "카탈로그에 작동압 없음, 총이동거리 2.3mm로 표기"
+  "note": "카탈로그에 작동압 없음, 총이동거리 2.3mm로 표기",
+  "id": "hmx-dune",
+  "image": "data/images/switches/hmx-dune.jpg"
  },
  {
   "page": 16,
@@ -2619,7 +2893,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "hmx-tipsy-red-switch",
+  "image": "data/images/switches/hmx-tipsy-red-switch.jpg"
  },
  {
   "page": 16,
@@ -2638,7 +2914,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "hmx-tequila-switch",
+  "image": "data/images/switches/hmx-tequila-switch.jpg"
  },
  {
   "page": 16,
@@ -2657,7 +2935,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-lotus-v2",
+  "image": "data/images/switches/jerrzi-lotus-v2.jpg"
  },
  {
   "page": 16,
@@ -2676,7 +2956,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "카탈로그에 타입 미표기"
+  "note": "카탈로그에 타입 미표기",
+  "id": "jerrzi-poseidon",
+  "image": "data/images/switches/jerrzi-poseidon.jpg"
  },
  {
   "page": 17,
@@ -2695,7 +2977,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-rainbow",
+  "image": "data/images/switches/jerrzi-rainbow.jpg"
  },
  {
   "page": 17,
@@ -2714,7 +2998,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-wind-rain-v2",
+  "image": "data/images/switches/jerrzi-wind-rain-v2.jpg"
  },
  {
   "page": 17,
@@ -2733,7 +3019,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-spring-rain",
+  "image": "data/images/switches/jerrzi-spring-rain.jpg"
  },
  {
   "page": 17,
@@ -2752,7 +3040,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "카탈로그에 타입 미표기"
+  "note": "카탈로그에 타입 미표기",
+  "id": "jerrzi-smoke-rain-v2",
+  "image": "data/images/switches/jerrzi-smoke-rain-v2.jpg"
  },
  {
   "page": 17,
@@ -2771,7 +3061,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-salt-ice",
+  "image": "data/images/switches/jerrzi-salt-ice.jpg"
  },
  {
   "page": 17,
@@ -2790,7 +3082,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-honey-bean",
+  "image": "data/images/switches/jerrzi-honey-bean.jpg"
  },
  {
   "page": 17,
@@ -2809,7 +3103,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-blueberry-mousse",
+  "image": "data/images/switches/jerrzi-blueberry-mousse.jpg"
  },
  {
   "page": 17,
@@ -2828,7 +3124,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-brownies",
+  "image": "data/images/switches/jerrzi-brownies.jpg"
  },
  {
   "page": 17,
@@ -2847,7 +3145,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-cream-strawberry",
+  "image": "data/images/switches/jerrzi-cream-strawberry.jpg"
  },
  {
   "page": 18,
@@ -2866,7 +3166,9 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-salt-mousse",
+  "image": "data/images/switches/jerrzi-salt-mousse.jpg"
  },
  {
   "page": 18,
@@ -2885,7 +3187,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-kyria-white",
+  "image": "data/images/switches/jerrzi-kyria-white.jpg"
  },
  {
   "page": 18,
@@ -2904,7 +3208,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-kyria-red",
+  "image": "data/images/switches/jerrzi-kyria-red.jpg"
  },
  {
   "page": 18,
@@ -2923,7 +3229,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-kyria-brown",
+  "image": "data/images/switches/jerrzi-kyria-brown.jpg"
  },
  {
   "page": 18,
@@ -2942,7 +3250,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-kyria-yellow",
+  "image": "data/images/switches/jerrzi-kyria-yellow.jpg"
  },
  {
   "page": 18,
@@ -2961,7 +3271,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-kyria-silver",
+  "image": "data/images/switches/jerrzi-kyria-silver.jpg"
  },
  {
   "page": 18,
@@ -2980,7 +3292,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-kyria-pink",
+  "image": "data/images/switches/jerrzi-kyria-pink.jpg"
  },
  {
   "page": 18,
@@ -2999,7 +3313,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "카탈로그에 타입 미표기"
+  "note": "카탈로그에 타입 미표기",
+  "id": "jerrzi-low-profile-red",
+  "image": "data/images/switches/jerrzi-low-profile-red.jpg"
  },
  {
   "page": 18,
@@ -3018,7 +3334,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "55±10",
-  "note": ""
+  "note": "",
+  "id": "jerrzi-low-profile-brown",
+  "image": "data/images/switches/jerrzi-low-profile-brown.jpg"
  },
  {
   "page": 19,
@@ -3037,7 +3355,9 @@
   "spring_mm": "",
   "pins": "",
   "tactile_force": "",
-  "note": "브랜드 미표기 (판매사 자체/OEM 추정)"
+  "note": "브랜드 미표기 (판매사 자체/OEM 추정)",
+  "id": "gray-snow-silent",
+  "image": "data/images/switches/gray-snow-silent.jpg"
  },
  {
   "page": 19,
@@ -3056,7 +3376,9 @@
   "spring_mm": "18",
   "pins": "",
   "tactile_force": "",
-  "note": "브랜드 미표기 (판매사 자체/OEM 추정)"
+  "note": "브랜드 미표기 (판매사 자체/OEM 추정)",
+  "id": "wob-snow-ink",
+  "image": "data/images/switches/wob-snow-ink.jpg"
  },
  {
   "page": 19,
@@ -3075,7 +3397,9 @@
   "spring_mm": "",
   "pins": "3",
   "tactile_force": "",
-  "note": "브랜드 미표기 (판매사 자체/OEM 추정)"
+  "note": "브랜드 미표기 (판매사 자체/OEM 추정)",
+  "id": "taro",
+  "image": "data/images/switches/taro.jpg"
  },
  {
   "page": 19,
@@ -3094,6 +3418,8 @@
   "spring_mm": "",
   "pins": "5",
   "tactile_force": "",
-  "note": "브랜드 미표기 (판매사 자체/OEM 추정)"
+  "note": "브랜드 미표기 (판매사 자체/OEM 추정)",
+  "id": "lemon-switch",
+  "image": "data/images/switches/lemon-switch.jpg"
  }
 ]

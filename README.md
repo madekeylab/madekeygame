@@ -46,3 +46,13 @@ npm test
 | GET | `/api/switches` | 전체 목록 |
 | POST | `/api/switches` | 스위치 추가 |
 | GET | `/api/meta` | 색상/브랜드 목록 |
+
+## 공급사 카탈로그 DB
+
+| 파일 | 내용 |
+|---|---|
+| `data/catalog_mathew_2026-11.json` | MATHEW TECHNOLOGY 스위치 163종 (스펙, USD 단가, MOQ, 사진 경로) |
+| `data/keycaps_vstarkeeb_2026-11.json` | Vstarkeeb 염료승화 PBT 키캡 17종 (프로파일, 키 수, 색상, 단가, 사진 경로) |
+| `data/images/switches/`, `data/images/keycaps/` | 카탈로그 PDF에서 잘라낸 제품 사진 |
+
+사진 검색용 `data/switches.json`과는 별개입니다. 사진 검색에 쓰려면 스템·하우징 색상을 채워 옮겨야 합니다.
